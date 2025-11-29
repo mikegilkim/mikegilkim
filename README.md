@@ -1,16 +1,40 @@
-## Hi there 👋
+# 👋 Hey, I'm **Mike**
 
-<!--
-**mikegilkim/mikegilkim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cloud Ops • Infra Tinkerer • Lazy Rabbit • Power Button Enthusiast**
 
-Here are some ideas to get you started:
+I break things so they can “magically” fix themselves.
+I automate stuff so Future Me doesn’t send hate mail to Past Me.
+I deploy things so bots have *quality entertainment* at 3AM.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 What I Build
+
+* **Infra tools & scripts** - because typing commands manually is for people with patience.
+* **Automations** - if it needs more than 1 click, it’s getting automated.
+
+---
+
+## 🛠️ My Toolbox
+
+**Platforms:** Linux (Ubuntu, Debian), Docker, Nginx, Cloudflare
+**Networking:** VPN, Firewalls, WAF, Reverse Proxies
+**Automation:** Bash, Cron, Webhooks
+**Hobbies:** Honeypots, dashboards, and breaking configs *responsibly* (…mostly)
+
+---
+
+## 📊 Current Interests
+
+* Sleep
+* Eliminating boring tasks, sleep
+* Dashboards. If it doesn’t move, I still graph it.
+
+---
+
+## 🤓 Fun Sysadmin Facts About Me
+
+* I trust **logs** more than humans, pets, and weather forecasts.
+* “Working perfectly” = “I haven’t looked at it today.”
+* 90% of my outages were handcrafted with love by… me.
+
